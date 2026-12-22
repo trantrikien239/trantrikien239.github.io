@@ -1,5 +1,5 @@
 ---
-title: AI What Ifs
+title: whAtIf
 layout: collection
 permalink: /ai-what-if/
 collection: ai_what_ifs

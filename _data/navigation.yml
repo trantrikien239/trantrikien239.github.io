@@ -10,7 +10,7 @@ main:
     url: /year-archive/
   - title: "ML Paper Review"
     url: /paper_review/
-  - title: "AI What Ifs"
+  - title: "whAtIf"
     url: /ai-what-if/
   # - title: "ELI5ML"
   #   url: /eli5ml/
