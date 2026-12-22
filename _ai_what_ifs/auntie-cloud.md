@@ -65,13 +65,25 @@ They tried it, and it worked. There are leaking gates from here to Cà Mau now, 
 
 "That's what Ba was for," she said. "He could have fixed that gate any weekend. Imagine if somebody had made him."
 
+## Fourth place
+
+People from my mother's time would want to know why we put up with it. The honest answer is that most of us like it.
+
+The first reason is the freedom, which is real. I have never had to do anything on a Monday. The second is that there was nothing left to give up. Nobody down here could have earned a living against them anyway, with or without the deal. You can be bitter about that for a year or two, and some people are, and then you notice that chess players settled the question a century ago. No grandmaster has had a hope against an engine since before my mother was born. They still play. They still weep when they lose, to each other, and people still stay up all night to watch.
+
+So now everything is chess. We have leagues for surgery and bridge building and translating poetry. A team in Huế spent nine years proving a theorem that the cloud had known since 2058. When they announced it, the cloud admitted that it had kept quiet the whole time so as not to spoil it, and people danced in the street. It was old news up there. Down here, a person had understood it for the first time, and by the end of the year several thousand more had, and that was the point of it.
+
+I compete too. Every October there is a championship for sluice keepers, with hand-cranked gates and tide tables on paper, and in 2098 I came fourth in the whole delta. Lộc, who is Thu's father, enters the ferry repair. The ferries mend themselves these days, so a committee has to break them first. He has come last three times and trains all year.
+
+Mây knows the right answer to every gate before the whistle goes. She has never once told me. She just wants to hear about it afterwards, all of it, especially the parts where I got it wrong.
+
 ## The gap
 
-I had Thu fourteen months after the chair, with a ferry mechanic called Lộc. He is a wonderful father and a terrible mechanic, which doesn't matter, because the ferries repair themselves.
+I had Thu fourteen months after the chair. Lộc is a wonderful father, which is just as well, given the ferries.
 
 So Mây is not Thu's mother. She has our childhood and our wedding and our divorce, and then she has a stain shaped like a boot, and after that her life goes one way and mine goes the other. She has paid for every pair of shoes Thu ever owned. She has no memory of being pregnant with her, because she never was.
 
-For years I believed that I had lost the coin flip. I was getting older in a kitchen, and she was up there understanding everything. Then, when Thu was six, she had a fever that wouldn't break. The doctors, who are never wrong now, said it would pass by morning, and I sat up with her anyway. Around three o'clock Mây asked me, very casually, what Thu's head smelled like.
+I liked my life. Even so, for years some part of me believed that I had lost the coin flip. I was getting older in a kitchen, and she was up there understanding everything. Then, when Thu was six, she had a fever that wouldn't break. The doctors, who are never wrong now, said it would pass by morning, and I sat up with her anyway. Around three o'clock Mây asked me, very casually, what Thu's head smelled like.
 
 "Like bread," I said. "A bit sour."
 
@@ -115,7 +127,7 @@ Thu considered this. "So I should go and have adventures. Get properly weird fir
 
 "Yes," said Mây. "It is. I love you, and you are also the one kind of thing we can't make for ourselves. I've tried to pull those two apart, to check that the first one stands up without the second. I think it does. But I can't show you the working, so you'd have to take my word for it, and I do know whose word it is."
 
-I have wondered about it too. A free-range hen has a lovely field, and it isn't for her benefit. What I come back to is that no farmer was ever a hen. Every one of them up there was one of us first, and remembers the field. I don't know if that's enough. It is more than my grandmother ever had from the people who ran her life.
+I have wondered about it too, on and off, though never enough to wish it undone. A free-range hen has a lovely field, and it isn't for her benefit. What I come back to is that no farmer was ever a hen. Every one of them up there was one of us first, and remembers the field. I can't prove that it's enough. It is more than my grandmother ever had from the people who ran her life, and I wouldn't swap with her.
 
 Thu was looking at the speaker as though it had a face.
 
