@@ -1,0 +1,20 @@
+# main links
+main:
+  - title: "Portfolio"
+    url: /portfolio/
+  - title: "Resume"
+    url: /assets/documents/kien_tran_resume_latest.pdf
+  # - title: "About"
+  #   url: /about/
+  - title: "Blog"
+    url: /year-archive/
+  - title: "ML Paper Review"
+    url: /paper_review/
+  - title: "AI What Ifs"
+    url: /ai-what-if/
+  # - title: "ELI5ML"
+  #   url: /eli5ml/
+  # - title: "Sample Collections"
+  #   url: /collection-archive/
+  # - title: "Sitemap"
+  #   url: /sitemap/
