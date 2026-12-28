@@ -7,7 +7,7 @@ header:
   og_image: /assets/images/what-if-banner.jpg
 ---
 
-*An AI What If, 2103*
+*An AI What If, 2103. Worldbuilding by Kien Tran, written by Astra 6.3.*
 
 ## I. The last thing he built
 
