@@ -529,19 +529,19 @@ A distance had opened between the two men that neither could cross.
 
 "Why?"
 
-"I could have started all of this at eighteen. Imagine what I might have accomplished."
+"I could have started all of this at thirty. Imagine what I might have accomplished."
 
 Bio Thomas laughed.
 
-"At eighteen, you were an idiot."
+"At thirty, you were an idiot."
 
 "That's true."
 
-"And you wouldn't remember marrying Margaret."
+"And you wouldn't remember the children growing up."
 
 "No."
 
-"Or having children."
+"Or growing old with Margaret."
 
 "No."
 
