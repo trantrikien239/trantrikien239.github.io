@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-This is a personal data-science blog/portfolio built with **Jekyll** using the **Minimal Mistakes** theme. It is published as a GitHub Pages site at `master-data.science` (see `CNAME`); pushing to the default branch deploys the site.
+This is a personal data-science blog/portfolio built with **Jekyll** using the **Minimal Mistakes** theme. It is published as a GitHub Pages site at `kientran.net` (see `CNAME`); pushing to the default branch deploys the site.
 
 ## Commands
 

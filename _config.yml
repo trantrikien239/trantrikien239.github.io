@@ -21,7 +21,7 @@ title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "Kien Tran"
 description              : "My journey of mastering data science"
-url                      : "https://master-data.science" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : "https://kientran.net" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "trantrikien239/trantrikien239.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
 teaser                   : "/assets/images/ai-default.png" # path of fallback teaser image, e.g. "/assets/images/500x300.png"

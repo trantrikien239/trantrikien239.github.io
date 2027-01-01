@@ -38,8 +38,8 @@ Let's predict whether or not the next order will have equal or more than 50% re-
 This is a good way to represent the problem since a good model should understand well the nature of each product and also harness that information to predict the percentage of re-purchase products.
 Below are the visualization of percentage of re-purchase distribution, in original and binary form.
 
-![Distribution](https://master-data.science/media/sequence_classification_1.png) 
-![Binary class](https://master-data.science/media/sequence_classification_2.png) 
+![Distribution](https://kientran.net/media/sequence_classification_1.png) 
+![Binary class](https://kientran.net/media/sequence_classification_2.png) 
 
 # Modeling
 For the POC, I employed a two-stages approach to the modeling process. 
@@ -48,7 +48,7 @@ First, create embedding for each `product_id` by using a word2vec model, which c
 
 Secondly, a recurrent neural network with 2 LSTM layers is employed for classification task. The structure of the neural network is described in the graph below:
 
-![LSTM network for classification task](https://master-data.science/media/lstm_classification_network.jpg)
+![LSTM network for classification task](https://kientran.net/media/lstm_classification_network.jpg)
 
 # Results
 Since the modeling has two distinctive part, let's discuss the results with the same manner. 
