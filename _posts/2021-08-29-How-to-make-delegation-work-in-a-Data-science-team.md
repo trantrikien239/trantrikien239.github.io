@@ -116,4 +116,4 @@ Collaboration is important in any team, especially a Data Science team. One pivo
 ---
 
 # Let’s get in touch
-This is Kien, I’m enthusiastic about data science and how it could help companies grow. [Have a chat with me!](https://master-data.science/2020/12/26/About-me.html)
+This is Kien, I’m enthusiastic about data science and how it could help companies grow. [Have a chat with me!](https://kientran.net/about/)

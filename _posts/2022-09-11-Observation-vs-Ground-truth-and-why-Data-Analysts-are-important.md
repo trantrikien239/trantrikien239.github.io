@@ -5,12 +5,12 @@ While reviewing probability and statistics for my Regression Analysis class, I w
 > 3 prisoners are informed by their jailer that one of them has been chosen at random to be executed, and the other 2 are to be freed. Prisoner A asks the jailer to tell him privately which of his fellow prisoners will be set free, claiming that there would be no harm in divulging this information, since he already knows that at least one will go free. The jailer refuses by arguing that if A knew, A’s probability of being executed would rise from 1/3 to 1/2 (i.e., there would only be 2 prisoners left). Whose reasoning is correct and why? [1]
 
 The main purpose of the problem is to practice conditional probability using Bayes Theorem. At first, I thought the problem was not that difficult and provide a answer as follow:
-![initial answer](https://master-data.science/media/three_prisoner_initial_answer.jpeg)
+![initial answer](https://kientran.net/media/three_prisoner_initial_answer.jpeg)
 
 I was convinced that the Jailer's reasoning was correct, that knowing the name of one of his cell-mate who will go free would help prisoner A reasons his chance to 1/2. Only when I looked at the solution, I realized that I was wrong.
 
-![solution1](https://master-data.science/media/three_prisoner_solution_1.png)
-![solution2](https://master-data.science/media/three_prisoner_solution_2.png)
+![solution1](https://kientran.net/media/three_prisoner_solution_1.png)
+![solution2](https://kientran.net/media/three_prisoner_solution_2.png)
 
 My initial answer didn't realize the difference between Observation (Jailer saying "Not B" - $NB$) and Ground truth (B go free - $\bar{B}$). In this case, the Observation $NB$ is also a **_random variable_** created from the Jailer's process to answer prisoner A's questions:
 - If A was to be executed, then the Jailer would choose randomly B or C to tell A one name of the other prisoner who would go free. Thus $Pr(NB) = Pr(NC) = 0.5$
